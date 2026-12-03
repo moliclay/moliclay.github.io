@@ -1,0 +1,19 @@
+<svg width="124" height="24" viewBox="0 0 124 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Pixel-style "clay_" + "LAB" matching ASTRODITHER aesthetic -->
+  <!-- c -->
+  <path d="M4 10H12V12H6V16H12V18H4V10Z" fill="white"/>
+  <!-- l -->
+  <path d="M16 5H18V16H21V18H16V5Z" fill="white"/>
+  <!-- a -->
+  <path d="M25 10H33V18H25V13H31V12H25V10ZM27 15V16H31V15H27Z" fill="white"/>
+  <!-- y -->
+  <path d="M37 10H39V16H43V10H45V21H37V19H43V18H37V10Z" fill="white"/>
+  <!-- underscore _ -->
+  <path d="M49 16H57V18H49V16Z" fill="white"/>
+  <!-- L -->
+  <path d="M72 5H74V16H81V18H72V5Z" fill="white"/>
+  <!-- A -->
+  <path d="M87 5H93V7H95V18H93V14H87V18H85V7H87V5ZM87 7V12H93V7H87Z" fill="white"/>
+  <!-- B -->
+  <path d="M99 5H107V7H109V10H107V12H109V16H107V18H99V5ZM101 7V10H107V7H101ZM101 12V16H107V12H101Z" fill="white"/>
+</svg>

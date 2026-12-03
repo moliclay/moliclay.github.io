@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://moliclay.github.io/sitemap.xml

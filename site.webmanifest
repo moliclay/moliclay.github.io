@@ -1,0 +1,36 @@
+{
+  "name": "clay · AI 前沿知识图谱与专栏",
+  "short_name": "clay",
+  "description": "AI 大模型前沿架构精读、交互式原理微实验与个人技术专栏",
+  "start_url": "/blog",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#06080d",
+  "background_color": "#06080d",
+  "icons": [
+    {
+      "src": "/web-app-manifest-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/web-app-manifest-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/web-app-manifest-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/web-app-manifest-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

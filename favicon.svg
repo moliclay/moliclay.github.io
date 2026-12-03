@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="46%" r="62%">
+      <stop offset="0%" stop-color="#111d30"/>
+      <stop offset="55%" stop-color="#080c14"/>
+      <stop offset="100%" stop-color="#05070b"/>
+    </radialGradient>
+    <linearGradient id="rimGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#21ffc0" stop-opacity="0.38"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#7c5cff" stop-opacity="0.34"/>
+    </linearGradient>
+    <linearGradient id="arcGrad" x1="15%" y1="12%" x2="88%" y2="90%">
+      <stop offset="0%" stop-color="#21ffc0"/>
+      <stop offset="52%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#7c5cff"/>
+    </linearGradient>
+    <linearGradient id="prismTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#21ffc0" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#17384d" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="prismLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#172740"/>
+      <stop offset="100%" stop-color="#090f1c"/>
+    </linearGradient>
+    <linearGradient id="prismRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2a2459"/>
+      <stop offset="100%" stop-color="#0d1224"/>
+    </linearGradient>
+    <radialGradient id="nodeGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#21ffc0" stop-opacity="0.85"/>
+      <stop offset="45%" stop-color="#21ffc0" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#21ffc0" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softBloom" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Obsidian Squircle Base -->
+  <rect x="14" y="14" width="484" height="484" rx="116" fill="url(#bgGlow)"/>
+  <rect x="18" y="18" width="476" height="476" rx="112" fill="none" stroke="url(#rimGrad)" stroke-width="5"/>
+
+  <!-- Subtle Outer Orbital Hairline -->
+  <circle cx="256" cy="256" r="184" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="2" stroke-dasharray="6 10"/>
+
+  <!-- Signature Optical 'C' Recursive Ring -->
+  <path
+    d="M 358 164 A 136 136 0 1 0 358 348"
+    fill="none"
+    stroke="url(#arcGrad)"
+    stroke-width="44"
+    stroke-linecap="round"
+    filter="url(#softBloom)"
+  />
+  <!-- Inner Crisp Specular Filament along the 'C' Arc -->
+  <path
+    d="M 358 164 A 136 136 0 1 0 358 348"
+    fill="none"
+    stroke="#eafff8"
+    stroke-opacity="0.55"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+
+  <!-- Central Faceted Obsidian Prism Core -->
+  <g transform="translate(256, 256)">
+    <polygon points="0,-64 56,-14 0,14 -56,-14" fill="url(#prismTop)"/>
+    <polygon points="-56,-14 0,14 0,68 -42,36" fill="url(#prismLeft)"/>
+    <polygon points="56,-14 0,14 0,68 42,36" fill="url(#prismRight)"/>
+    <polyline points="-56,-14 0,-64 56,-14 42,36 0,68 -42,36 -56,-14" fill="none" stroke="#21ffc0" stroke-opacity="0.65" stroke-width="3.5" stroke-linejoin="round"/>
+    <line x1="-56" y1="-14" x2="0" y2="14" stroke="#ffffff" stroke-opacity="0.45" stroke-width="2.5"/>
+    <line x1="56" y1="-14" x2="0" y2="14" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="2.5"/>
+    <line x1="0" y1="14" x2="0" y2="68" stroke="#7c5cff" stroke-opacity="0.55" stroke-width="2.5"/>
+  </g>
+
+  <!-- Singularity / Frontier Node at 'C' Aperture -->
+  <circle cx="388" cy="256" r="56" fill="url(#nodeGlow)"/>
+  <circle cx="388" cy="256" r="20" fill="#21ffc0"/>
+  <circle cx="388" cy="256" r="8" fill="#ffffff"/>
+</svg>
